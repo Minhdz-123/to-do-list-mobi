@@ -1,0 +1,42 @@
+========================================
+HƯỚNG DẪN NHANH - THÊM FLUTTER SDK
+========================================
+
+CÁCH 1: Nếu bạn ĐÃ CÀI Flutter
+---------------------------------
+1. Mở file: local.properties
+2. Tìm dòng có # flutter.sdk=...
+3. Bỏ dấu # và thay đổi đường dẫn thành đường dẫn Flutter SDK của bạn
+   Ví dụ: flutter.sdk=C\:\\src\\flutter
+   (Lưu ý: Phải dùng 2 dấu \\ thay vì 1 dấu \)
+
+4. Lưu file và Sync Gradle trong Android Studio
+
+CÁCH 2: Nếu bạn CHƯA CÀI Flutter
+---------------------------------
+1. Tải Flutter từ: https://flutter.dev/docs/get-started/install/windows
+2. Giải nén vào một thư mục (ví dụ: C:\src\flutter)
+3. Thêm Flutter vào PATH (tùy chọn)
+4. Thêm dòng sau vào file local.properties:
+   flutter.sdk=C\:\\src\\flutter
+   (Thay C\:\\src\\flutter bằng đường dẫn thực tế của bạn)
+
+5. Sync Gradle trong Android Studio
+
+CÁCH TÌM ĐƯỜNG DẪN FLUTTER SDK
+---------------------------------
+- Nếu Flutter đã được cài và có trong PATH:
+  Chạy lệnh: flutter doctor -v
+  Xem dòng "Flutter SDK at: ..."
+
+- Nếu Flutter chưa có trong PATH:
+  Tìm thư mục chứa file bin\flutter.bat
+
+SAU KHI THÊM FLUTTER SDK
+---------------------------------
+1. Sync Gradle (File > Sync Project with Gradle Files)
+2. Chạy: flutter pub get
+3. Chạy ứng dụng
+
+========================================
+
